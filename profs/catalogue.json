@@ -1,7 +1,7 @@
 {
   "page": "profs",
   "titre": "Applis pour les profs d'électricité",
-  "misAJour": "2026-12-18T11:42:04.442Z",
+  "misAJour": "2026-12-18T12:15:22.921Z",
   "applis": [
     {
       "id": "simufolio-mini",
@@ -10,23 +10,27 @@
       "date": "18/12/2026",
       "description": "Dessiner et simuler des schémas électriques sur folio : contacteurs, boutons, moteurs, temporisations.",
       "nouveautes": "",
-      "logo": "logos/simufolio-mini.svg",
+      "logo": "",
       "fichiers": {
         "windows": {
-          "url": "https://github.com/jeromeolivierrousseau/applis/releases/download/simufolio-mini-v1/simufolio-mini-v1-windows.exe",
+          "url": "https://github.com/jeromeolivierrousseau/simufolio-mini/releases/download/v1/simufolio-mini-v1-windows.exe",
           "taille": 102060440
         },
         "android": {
-          "url": "https://github.com/jeromeolivierrousseau/applis/releases/download/simufolio-mini-v1/simufolio-mini-v1-android.apk",
+          "url": "https://github.com/jeromeolivierrousseau/simufolio-mini/releases/download/v1/simufolio-mini-v1-android.apk",
           "taille": 1025141
         },
         "html": {
-          "url": "applis/simufolio-mini/",
+          "url": "https://jeromeolivierrousseau.github.io/simufolio-mini/app/",
           "taille": 444907
         },
         "notice": {
-          "url": "https://github.com/jeromeolivierrousseau/applis/releases/download/simufolio-mini-v1/simufolio-mini-v1-notice.pdf",
+          "url": "https://github.com/jeromeolivierrousseau/simufolio-mini/releases/download/v1/simufolio-mini-v1-notice.pdf",
           "taille": 2481251
+        },
+        "page": {
+          "url": "https://jeromeolivierrousseau.github.io/simufolio-mini/",
+          "taille": 0
         }
       }
     },
@@ -37,19 +41,23 @@
       "date": "13/12/2026",
       "description": "Voir d'un coup d'œil qui a un stage et qui n'en a pas, par classe, à partir de Pronote (lecture seule).",
       "nouveautes": "",
-      "logo": "logos/convention-mini.svg",
+      "logo": "",
       "fichiers": {
         "windows": {
-          "url": "https://github.com/jeromeolivierrousseau/applis/releases/download/convention-mini-v1-8/convention-mini-v1-8-windows.exe",
+          "url": "https://github.com/jeromeolivierrousseau/convention-mini/releases/download/v1-8/convention-mini-v1-8-windows.exe",
           "taille": 102026845
         },
         "android": {
-          "url": "https://github.com/jeromeolivierrousseau/applis/releases/download/convention-mini-v1-8/convention-mini-v1-8-android.apk",
+          "url": "https://github.com/jeromeolivierrousseau/convention-mini/releases/download/v1-8/convention-mini-v1-8-android.apk",
           "taille": 939640
         },
         "notice": {
-          "url": "https://github.com/jeromeolivierrousseau/applis/releases/download/convention-mini-v1-8/convention-mini-v1-8-notice.pdf",
+          "url": "https://github.com/jeromeolivierrousseau/convention-mini/releases/download/v1-8/convention-mini-v1-8-notice.pdf",
           "taille": 697106
+        },
+        "page": {
+          "url": "https://jeromeolivierrousseau.github.io/convention-mini/",
+          "taille": 0
         }
       }
     },
@@ -60,23 +68,27 @@
       "date": "18/12/2026",
       "description": "Concevoir et fabriquer des pieuvres électriques : plan du logement, gaines, longueurs, matériel, tableau.",
       "nouveautes": "",
-      "logo": "logos/pieuvriste-mini.svg",
+      "logo": "",
       "fichiers": {
         "windows": {
-          "url": "https://github.com/jeromeolivierrousseau/applis/releases/download/pieuvriste-mini-v1/pieuvriste-mini-v1-windows.exe",
-          "taille": 103019260
+          "url": "https://github.com/jeromeolivierrousseau/pieuvriste-mini/releases/download/v1/pieuvriste-mini-v1-windows.exe",
+          "taille": 103019818
         },
         "android": {
-          "url": "https://github.com/jeromeolivierrousseau/applis/releases/download/pieuvriste-mini-v1/pieuvriste-mini-v1-android.apk",
-          "taille": 2165494
+          "url": "https://github.com/jeromeolivierrousseau/pieuvriste-mini/releases/download/v1/pieuvriste-mini-v1-android.apk",
+          "taille": 2166174
         },
         "html": {
-          "url": "applis/pieuvriste-mini/",
-          "taille": 3201996
+          "url": "https://jeromeolivierrousseau.github.io/pieuvriste-mini/app/",
+          "taille": 3203618
         },
         "notice": {
-          "url": "https://github.com/jeromeolivierrousseau/applis/releases/download/pieuvriste-mini-v1/pieuvriste-mini-v1-notice.pdf",
-          "taille": 4510463
+          "url": "https://github.com/jeromeolivierrousseau/pieuvriste-mini/releases/download/v1/pieuvriste-mini-v1-notice.pdf",
+          "taille": 4521638
+        },
+        "page": {
+          "url": "https://jeromeolivierrousseau.github.io/pieuvriste-mini/",
+          "taille": 0
         }
       }
     },
@@ -87,23 +99,27 @@
       "date": "17/12/2026",
       "description": "19 montages électriques à voir, câbler et imprimer : allumages, prises, circuits spécialisés, VMC, chauffe-eau.",
       "nouveautes": "",
-      "logo": "logos/carnet-de-cablage-mini.svg",
+      "logo": "",
       "fichiers": {
         "windows": {
-          "url": "https://github.com/jeromeolivierrousseau/applis/releases/download/carnet-de-cablage-mini-v1/carnet-de-cablage-mini-v1-windows.exe",
+          "url": "https://github.com/jeromeolivierrousseau/carnet-de-cablage-mini/releases/download/v1/carnet-de-cablage-mini-v1-windows.exe",
           "taille": 102512212
         },
         "android": {
-          "url": "https://github.com/jeromeolivierrousseau/applis/releases/download/carnet-de-cablage-mini-v1/carnet-de-cablage-mini-v1-android.apk",
+          "url": "https://github.com/jeromeolivierrousseau/carnet-de-cablage-mini/releases/download/v1/carnet-de-cablage-mini-v1-android.apk",
           "taille": 1337474
         },
         "html": {
-          "url": "applis/carnet-de-cablage-mini/",
+          "url": "https://jeromeolivierrousseau.github.io/carnet-de-cablage-mini/app/",
           "taille": 681239
         },
         "notice": {
-          "url": "https://github.com/jeromeolivierrousseau/applis/releases/download/carnet-de-cablage-mini-v1/carnet-de-cablage-mini-v1-notice.pdf",
+          "url": "https://github.com/jeromeolivierrousseau/carnet-de-cablage-mini/releases/download/v1/carnet-de-cablage-mini-v1-notice.pdf",
           "taille": 2911505
+        },
+        "page": {
+          "url": "https://jeromeolivierrousseau.github.io/carnet-de-cablage-mini/",
+          "taille": 0
         }
       }
     }
