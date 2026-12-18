@@ -1,7 +1,7 @@
 {
   "page": "eleves",
   "titre": "Mes applis d'électricité",
-  "misAJour": "2026-12-18T20:55:52.594Z",
+  "misAJour": "2026-12-18T20:59:21.209Z",
   "applis": [
     {
       "id": "simufolio-mini",
@@ -49,11 +49,11 @@
       "fichiers": {
         "windows": {
           "url": "https://github.com/jeromeolivierrousseau/pieuvriste-mini/releases/download/v1/pieuvriste-mini-v1-windows.exe",
-          "taille": 103031606
+          "taille": 103031968
         },
         "android": {
           "url": "https://github.com/jeromeolivierrousseau/pieuvriste-mini/releases/download/v1/pieuvriste-mini-v1-android.apk",
-          "taille": 2184402
+          "taille": 2184834
         },
         "mac": {
           "url": "https://github.com/jeromeolivierrousseau/pieuvriste-mini/releases/download/v1/pieuvriste-mini-v1-mac.dmg",
@@ -61,7 +61,7 @@
         },
         "notice": {
           "url": "https://github.com/jeromeolivierrousseau/pieuvriste-mini/releases/download/v1/pieuvriste-mini-v1-notice.pdf",
-          "taille": 4565257
+          "taille": 4579998
         },
         "iphone": {
           "url": "https://jeromeolivierrousseau.github.io/pieuvriste-mini/pieuvriste-mini.mobileconfig",
