@@ -1,7 +1,7 @@
 {
   "page": "eleves",
   "titre": "Mes applis d'électricité",
-  "misAJour": "2026-12-18T19:16:40.422Z",
+  "misAJour": "2026-12-18T19:24:44.368Z",
   "applis": [
     {
       "id": "simufolio-mini",
@@ -82,9 +82,17 @@
           "url": "https://github.com/jeromeolivierrousseau/carnet-de-cablage-mini/releases/download/v2/carnet-de-cablage-mini-v2-android.apk",
           "taille": 1339162
         },
+        "mac": {
+          "url": "https://github.com/jeromeolivierrousseau/carnet-de-cablage-mini/releases/download/v2/carnet-de-cablage-mini-v2-mac.dmg",
+          "taille": 228811940
+        },
         "notice": {
           "url": "https://github.com/jeromeolivierrousseau/carnet-de-cablage-mini/releases/download/v2/carnet-de-cablage-mini-v2-notice.pdf",
           "taille": 2911505
+        },
+        "iphone": {
+          "url": "https://jeromeolivierrousseau.github.io/carnet-de-cablage-mini/carnet-de-cablage-mini.mobileconfig",
+          "taille": 0
         },
         "page": {
           "url": "https://jeromeolivierrousseau.github.io/carnet-de-cablage-mini/",
