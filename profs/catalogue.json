@@ -1,7 +1,7 @@
 {
   "page": "profs",
   "titre": "Applis pour les profs d'électricité",
-  "misAJour": "2026-12-18T19:52:53.781Z",
+  "misAJour": "2026-12-18T19:54:46.835Z",
   "applis": [
     {
       "id": "simufolio-mini",
@@ -53,7 +53,7 @@
         },
         "mac": {
           "url": "https://github.com/jeromeolivierrousseau/eleacpro/releases/download/v9/eleacpro-v9-mac.dmg",
-          "taille": 228568718
+          "taille": 228568312
         },
         "page": {
           "url": "https://jeromeolivierrousseau.github.io/eleacpro/",
