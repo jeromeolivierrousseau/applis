@@ -1,7 +1,7 @@
 {
   "page": "profs",
   "titre": "Applis pour les profs d'électricité",
-  "misAJour": "2026-12-18T12:48:02.247Z",
+  "misAJour": "2026-12-18T13:20:04.130Z",
   "applis": [
     {
       "id": "simufolio-mini",
@@ -26,6 +26,25 @@
         },
         "page": {
           "url": "https://jeromeolivierrousseau.github.io/simufolio-mini/",
+          "taille": 0
+        }
+      }
+    },
+    {
+      "id": "eleacpro",
+      "nom": "ÉléaCPro",
+      "version": "V9",
+      "date": "14/12/2026",
+      "description": "Lire les TP numériques rendus sur ÉLÉA et remplir les grilles C-PRO.",
+      "nouveautes": "",
+      "logo": "",
+      "fichiers": {
+        "windows": {
+          "url": "https://github.com/jeromeolivierrousseau/eleacpro/releases/download/v9/eleacpro-v9-windows.exe",
+          "taille": 102093247
+        },
+        "page": {
+          "url": "https://jeromeolivierrousseau.github.io/eleacpro/",
           "taille": 0
         }
       }
