@@ -1,7 +1,7 @@
 {
   "page": "eleves",
   "titre": "Mes applis d'électricité",
-  "misAJour": "2026-12-18T22:36:16.690Z",
+  "misAJour": "2026-12-18T22:39:10.909Z",
   "applis": [
     {
       "id": "simufolio-mini",
@@ -57,7 +57,7 @@
         },
         "mac": {
           "url": "https://github.com/jeromeolivierrousseau/pieuvriste-mini/releases/download/v1-1/pieuvriste-mini-v1-1-mac.dmg",
-          "taille": 229627897
+          "taille": 229632032
         },
         "notice": {
           "url": "https://github.com/jeromeolivierrousseau/pieuvriste-mini/releases/download/v1-1/pieuvriste-mini-v1-1-notice.pdf",
