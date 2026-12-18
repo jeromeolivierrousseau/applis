@@ -1,7 +1,7 @@
 {
   "page": "profs",
   "titre": "Applis pour les profs d'électricité",
-  "misAJour": "2026-12-18T11:05:13.564Z",
+  "misAJour": "2026-12-18T11:42:04.442Z",
   "applis": [
     {
       "id": "simufolio-mini",
@@ -64,19 +64,19 @@
       "fichiers": {
         "windows": {
           "url": "https://github.com/jeromeolivierrousseau/applis/releases/download/pieuvriste-mini-v1/pieuvriste-mini-v1-windows.exe",
-          "taille": 103019142
+          "taille": 103019260
         },
         "android": {
           "url": "https://github.com/jeromeolivierrousseau/applis/releases/download/pieuvriste-mini-v1/pieuvriste-mini-v1-android.apk",
-          "taille": 2165334
+          "taille": 2165494
         },
         "html": {
           "url": "applis/pieuvriste-mini/",
-          "taille": 3201648
+          "taille": 3201996
         },
         "notice": {
           "url": "https://github.com/jeromeolivierrousseau/applis/releases/download/pieuvriste-mini-v1/pieuvriste-mini-v1-notice.pdf",
-          "taille": 4515411
+          "taille": 4510463
         }
       }
     },
