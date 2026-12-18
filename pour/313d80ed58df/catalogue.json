@@ -1,6 +1,143 @@
 {
   "page": "personne",
   "titre": "Applis pour William",
-  "misAJour": "2026-12-18T19:52:20.447Z",
-  "applis": []
+  "misAJour": "2026-12-18T19:52:53.877Z",
+  "applis": [
+    {
+      "id": "simufolio-mini",
+      "nom": "SimuFolio Mini",
+      "version": "V1",
+      "date": "18/12/2026",
+      "description": "Dessiner et simuler des schémas électriques sur folio : contacteurs, boutons, moteurs, temporisations.",
+      "nouveautes": "",
+      "logo": "",
+      "fichiers": {
+        "windows": {
+          "url": "https://github.com/jeromeolivierrousseau/simufolio-mini/releases/download/v1/simufolio-mini-v1-windows.exe",
+          "taille": 102060440
+        },
+        "android": {
+          "url": "https://github.com/jeromeolivierrousseau/simufolio-mini/releases/download/v1/simufolio-mini-v1-android.apk",
+          "taille": 1025141
+        },
+        "mac": {
+          "url": "https://github.com/jeromeolivierrousseau/simufolio-mini/releases/download/v1/simufolio-mini-v1-mac.dmg",
+          "taille": 228554884
+        },
+        "notice": {
+          "url": "https://github.com/jeromeolivierrousseau/simufolio-mini/releases/download/v1/simufolio-mini-v1-notice.pdf",
+          "taille": 2481251
+        },
+        "iphone": {
+          "url": "https://jeromeolivierrousseau.github.io/simufolio-mini/simufolio-mini.mobileconfig",
+          "taille": 0
+        },
+        "page": {
+          "url": "https://jeromeolivierrousseau.github.io/simufolio-mini/",
+          "taille": 0
+        }
+      }
+    },
+    {
+      "id": "convention-mini",
+      "nom": "Convention Mini",
+      "version": "V1.8",
+      "date": "18/12/2026",
+      "description": "Voir d'un coup d'œil qui a un stage et qui n'en a pas, par classe, à partir de Pronote (lecture seule).",
+      "nouveautes": "",
+      "logo": "",
+      "fichiers": {
+        "windows": {
+          "url": "https://github.com/jeromeolivierrousseau/convention-mini/releases/download/v1-8/convention-mini-v1-8-windows.exe",
+          "taille": 102026845
+        },
+        "android": {
+          "url": "https://github.com/jeromeolivierrousseau/convention-mini/releases/download/v1-8/convention-mini-v1-8-android.apk",
+          "taille": 939640
+        },
+        "mac": {
+          "url": "https://github.com/jeromeolivierrousseau/convention-mini/releases/download/v1-8/convention-mini-v1-8-mac.dmg",
+          "taille": 228333166
+        },
+        "notice": {
+          "url": "https://github.com/jeromeolivierrousseau/convention-mini/releases/download/v1-8/convention-mini-v1-8-notice.pdf",
+          "taille": 697106
+        },
+        "page": {
+          "url": "https://jeromeolivierrousseau.github.io/convention-mini/",
+          "taille": 0
+        }
+      }
+    },
+    {
+      "id": "pieuvriste-mini",
+      "nom": "Pieuvriste Mini",
+      "version": "V1",
+      "date": "18/12/2026",
+      "description": "Concevoir et fabriquer des pieuvres électriques : plan du logement, gaines, longueurs, matériel, tableau.",
+      "nouveautes": "Spots encastrés (comptés par tranche de 300 VA comme le veut la norme) et prise TV, à la demande d'un collègue.",
+      "logo": "",
+      "fichiers": {
+        "windows": {
+          "url": "https://github.com/jeromeolivierrousseau/pieuvriste-mini/releases/download/v1/pieuvriste-mini-v1-windows.exe",
+          "taille": 103030422
+        },
+        "android": {
+          "url": "https://github.com/jeromeolivierrousseau/pieuvriste-mini/releases/download/v1/pieuvriste-mini-v1-android.apk",
+          "taille": 2182418
+        },
+        "mac": {
+          "url": "https://github.com/jeromeolivierrousseau/pieuvriste-mini/releases/download/v1/pieuvriste-mini-v1-mac.dmg",
+          "taille": 229626197
+        },
+        "notice": {
+          "url": "https://github.com/jeromeolivierrousseau/pieuvriste-mini/releases/download/v1/pieuvriste-mini-v1-notice.pdf",
+          "taille": 4563944
+        },
+        "iphone": {
+          "url": "https://jeromeolivierrousseau.github.io/pieuvriste-mini/pieuvriste-mini.mobileconfig",
+          "taille": 0
+        },
+        "page": {
+          "url": "https://jeromeolivierrousseau.github.io/pieuvriste-mini/",
+          "taille": 0
+        }
+      }
+    },
+    {
+      "id": "carnet-de-cablage-mini",
+      "nom": "Carnet de câblage mini",
+      "version": "V2",
+      "date": "18/12/2026",
+      "description": "19 montages électriques à voir, câbler et imprimer : allumages, prises, circuits spécialisés, VMC, chauffe-eau.",
+      "nouveautes": "Téléphone Android : l'écran tourne (debout ou couché), affichage adapté aux petits écrans, zoom à deux doigts sur le dessin. Nouvelle page de garde du carnet (maison en coupe).",
+      "logo": "",
+      "fichiers": {
+        "windows": {
+          "url": "https://github.com/jeromeolivierrousseau/carnet-de-cablage-mini/releases/download/v2/carnet-de-cablage-mini-v2-windows.exe",
+          "taille": 102513338
+        },
+        "android": {
+          "url": "https://github.com/jeromeolivierrousseau/carnet-de-cablage-mini/releases/download/v2/carnet-de-cablage-mini-v2-android.apk",
+          "taille": 1339162
+        },
+        "mac": {
+          "url": "https://github.com/jeromeolivierrousseau/carnet-de-cablage-mini/releases/download/v2/carnet-de-cablage-mini-v2-mac.dmg",
+          "taille": 228811940
+        },
+        "notice": {
+          "url": "https://github.com/jeromeolivierrousseau/carnet-de-cablage-mini/releases/download/v2/carnet-de-cablage-mini-v2-notice.pdf",
+          "taille": 2911505
+        },
+        "iphone": {
+          "url": "https://jeromeolivierrousseau.github.io/carnet-de-cablage-mini/carnet-de-cablage-mini.mobileconfig",
+          "taille": 0
+        },
+        "page": {
+          "url": "https://jeromeolivierrousseau.github.io/carnet-de-cablage-mini/",
+          "taille": 0
+        }
+      }
+    }
+  ]
 }
