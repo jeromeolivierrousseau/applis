@@ -1,7 +1,7 @@
 {
   "page": "personne",
   "titre": "Applis pour William",
-  "misAJour": "2026-12-18T21:18:07.859Z",
+  "misAJour": "2026-12-18T21:20:50.437Z",
   "applis": [
     {
       "id": "simufolio-mini",
@@ -88,7 +88,7 @@
         },
         "mac": {
           "url": "https://github.com/jeromeolivierrousseau/pieuvriste-mini/releases/download/v1/pieuvriste-mini-v1-mac.dmg",
-          "taille": 229626197
+          "taille": 229630675
         },
         "notice": {
           "url": "https://github.com/jeromeolivierrousseau/pieuvriste-mini/releases/download/v1/pieuvriste-mini-v1-notice.pdf",
