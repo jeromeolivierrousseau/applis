@@ -1,7 +1,7 @@
 {
   "page": "personne",
   "titre": "Applis pour William",
-  "misAJour": "2026-12-18T22:39:11.079Z",
+  "misAJour": "2026-12-18T22:41:16.066Z",
   "applis": [
     {
       "id": "simufolio-mini",
@@ -49,7 +49,11 @@
       "fichiers": {
         "windows": {
           "url": "https://github.com/jeromeolivierrousseau/convention-mini-william/releases/download/v1-0/convention-mini-william-v1-0-windows.exe",
-          "taille": 102029861
+          "taille": 102029915
+        },
+        "android": {
+          "url": "https://github.com/jeromeolivierrousseau/convention-mini-william/releases/download/v1-0/convention-mini-william-v1-0-android.apk",
+          "taille": 946947
         },
         "page": {
           "url": "https://jeromeolivierrousseau.github.io/convention-mini-william/",
