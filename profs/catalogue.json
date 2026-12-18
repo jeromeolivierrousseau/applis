@@ -1,7 +1,7 @@
 {
   "page": "profs",
   "titre": "Applis pour les profs d'électricité",
-  "misAJour": "2026-12-18T19:24:44.427Z",
+  "misAJour": "2026-12-18T19:52:20.389Z",
   "applis": [
     {
       "id": "simufolio-mini",
@@ -42,7 +42,7 @@
       "id": "eleacpro",
       "nom": "ÉléaCPro",
       "version": "V9",
-      "date": "14/12/2026",
+      "date": "18/12/2026",
       "description": "Lire les TP numériques rendus sur ÉLÉA et remplir les grilles C-PRO.",
       "nouveautes": "",
       "logo": "",
@@ -50,6 +50,10 @@
         "windows": {
           "url": "https://github.com/jeromeolivierrousseau/eleacpro/releases/download/v9/eleacpro-v9-windows.exe",
           "taille": 102093247
+        },
+        "mac": {
+          "url": "https://github.com/jeromeolivierrousseau/eleacpro/releases/download/v9/eleacpro-v9-mac.dmg",
+          "taille": 228568718
         },
         "page": {
           "url": "https://jeromeolivierrousseau.github.io/eleacpro/",
@@ -61,7 +65,7 @@
       "id": "convention-mini",
       "nom": "Convention Mini",
       "version": "V1.8",
-      "date": "13/12/2026",
+      "date": "18/12/2026",
       "description": "Voir d'un coup d'œil qui a un stage et qui n'en a pas, par classe, à partir de Pronote (lecture seule).",
       "nouveautes": "",
       "logo": "",
@@ -73,6 +77,10 @@
         "android": {
           "url": "https://github.com/jeromeolivierrousseau/convention-mini/releases/download/v1-8/convention-mini-v1-8-android.apk",
           "taille": 939640
+        },
+        "mac": {
+          "url": "https://github.com/jeromeolivierrousseau/convention-mini/releases/download/v1-8/convention-mini-v1-8-mac.dmg",
+          "taille": 228333166
         },
         "notice": {
           "url": "https://github.com/jeromeolivierrousseau/convention-mini/releases/download/v1-8/convention-mini-v1-8-notice.pdf",
@@ -101,9 +109,17 @@
           "url": "https://github.com/jeromeolivierrousseau/pieuvriste-mini/releases/download/v1/pieuvriste-mini-v1-android.apk",
           "taille": 2182418
         },
+        "mac": {
+          "url": "https://github.com/jeromeolivierrousseau/pieuvriste-mini/releases/download/v1/pieuvriste-mini-v1-mac.dmg",
+          "taille": 229626197
+        },
         "notice": {
           "url": "https://github.com/jeromeolivierrousseau/pieuvriste-mini/releases/download/v1/pieuvriste-mini-v1-notice.pdf",
           "taille": 4563944
+        },
+        "iphone": {
+          "url": "https://jeromeolivierrousseau.github.io/pieuvriste-mini/pieuvriste-mini.mobileconfig",
+          "taille": 0
         },
         "page": {
           "url": "https://jeromeolivierrousseau.github.io/pieuvriste-mini/",
